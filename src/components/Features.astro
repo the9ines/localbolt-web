@@ -1,0 +1,96 @@
+---
+// Features section — copy is placeholder, needs PM review
+const features = [
+  {
+    icon: '🔒',
+    title: 'End-to-End Encrypted',
+    description: 'Every transfer is encrypted using the Bolt Protocol. Only the sender and receiver can access the data.',
+  },
+  {
+    icon: '🔗',
+    title: 'Peer-to-Peer',
+    description: 'Files transfer directly between devices over WebRTC. No server ever sees your files.',
+  },
+  {
+    icon: '🚫',
+    title: 'No Accounts',
+    description: 'No sign-up, no login, no tracking. Open the app and start transferring.',
+  },
+  {
+    icon: '📏',
+    title: 'No Size Limits',
+    description: 'Transfer files of any size. Chunked streaming means memory usage stays constant.',
+  },
+  {
+    icon: '✅',
+    title: 'Verified Identity',
+    description: 'SAS verification and TOFU pinning ensure you are connected to who you think you are.',
+  },
+  {
+    icon: '🌐',
+    title: 'Works Anywhere',
+    description: 'Browser-based. Works on desktop, mobile, and across networks — no install required.',
+  },
+];
+---
+
+<section class="features">
+  <h2>Built for Privacy</h2>
+  <div class="grid">
+    {features.map((f) => (
+      <div class="card">
+        <div class="icon">{f.icon}</div>
+        <h3>{f.title}</h3>
+        <p>{f.description}</p>
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .features {
+    padding: 4rem 1.5rem;
+    max-width: 960px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 3rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    text-align: left;
+  }
+
+  .card {
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(255, 255, 255, 0.02);
+  }
+
+  .icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 0.4rem;
+  }
+
+  p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.5);
+  }
+</style>

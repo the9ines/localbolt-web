@@ -1,0 +1,102 @@
+---
+// FAQ section — copy is placeholder, needs PM review
+const faqs = [
+  {
+    q: 'Is it really peer-to-peer?',
+    a: 'Yes. Files transfer directly between devices using WebRTC. A signaling server helps devices find each other, but never sees your files or their contents.',
+  },
+  {
+    q: 'What encryption does LocalBolt use?',
+    a: 'The Bolt Protocol uses X25519 key agreement, XSalsa20-Poly1305 authenticated encryption, and a forward-secret BTR ratchet. Every chunk is encrypted with a unique key.',
+  },
+  {
+    q: 'Do I need to create an account?',
+    a: 'No. LocalBolt requires no accounts, no sign-up, and no personal information. Open the app and start transferring.',
+  },
+  {
+    q: 'Is there a file size limit?',
+    a: 'No. Files are streamed in chunks, so memory usage stays constant regardless of file size. Transfer speed depends on your connection.',
+  },
+  {
+    q: 'Does it work across networks?',
+    a: 'Yes. LocalBolt works on the same LAN and across the internet. Cloud signaling enables discovery between any two devices with a browser.',
+  },
+  {
+    q: 'Is LocalBolt open source?',
+    a: 'Yes. The Bolt Protocol, SDK, and LocalBolt app are all open source under MIT license.',
+  },
+];
+---
+
+<section class="faq">
+  <h2>FAQ</h2>
+  <div class="list">
+    {faqs.map((item) => (
+      <details class="item">
+        <summary>{item.q}</summary>
+        <p>{item.a}</p>
+      </details>
+    ))}
+  </div>
+</section>
+
+<style>
+  .faq {
+    padding: 4rem 1.5rem;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .item {
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.02);
+    overflow: hidden;
+  }
+
+  summary {
+    padding: 1rem 1.25rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #fff;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary::before {
+    content: '+';
+    display: inline-block;
+    width: 1.25rem;
+    color: rgba(255, 255, 255, 0.3);
+    font-weight: 400;
+  }
+
+  details[open] summary::before {
+    content: '−';
+  }
+
+  p {
+    padding: 0 1.25rem 1rem 2.5rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.5);
+  }
+</style>

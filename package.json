@@ -1,0 +1,17 @@
+{
+  "name": "localbolt-web",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LocalBolt — hosted site shell at localbolt.app",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run sync-app && astro build",
+    "preview": "astro preview",
+    "sync-app": "bash scripts/sync-app.sh",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.9.3"
+  }
+}
