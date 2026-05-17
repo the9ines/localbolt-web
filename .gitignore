@@ -6,3 +6,6 @@ dist/
 
 # localbolt app build artifact — synced by scripts/sync-app.sh, not committed
 public/app/
+
+# Local Netlify folder
+.netlify
